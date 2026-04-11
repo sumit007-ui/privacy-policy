@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | RunnSeegaa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF3B30; /* Dynamic Apple Red */
+            --bg: #000000;
+            --glass: rgba(255, 255, 255, 0.05);
+            --text: #ffffff;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 50px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 30px;
+            color: rgba(255,255,255,0.9);
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+        }
+
+        p {
+            color: rgba(255,255,255,0.7);
+            font-size: 1.1rem;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 12px;
+            color: rgba(255,255,255,0.8);
+        }
+
+        .contact-card {
+            margin-top: 40px;
+            background: linear-gradient(90deg, var(--primary), #FF7A00);
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+            text-decoration: none;
+            display: block;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: scale(1.02);
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 30px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p>RunnSeegaa respects your privacy and is committed to protecting your personal information. This policy explains how we handle your data.</p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+            <li><strong>Authentication Data:</strong> Your email address and basic profile information provided securely via Google Sign-In.</li>
+            <li><strong>App Performance:</strong> Anonymous data related to app performance and usage to improve your experience.</li>
+        </ul>
+
+        <h2>2. How We Use Information</h2>
+        <ul>
+            <li>To provide secure authentication and core marketplace functionality.</li>
+            <li>To track orders and maintain your personalized shopping cart.</li>
+            <li>To communicate important updates regarding your account or orders.</li>
+        </ul>
+
+        <h2>3. Data Protection & Sharing</h2>
+        <p>Your privacy is our priority. We <strong>never sell</strong> your data. Information is only shared with trusted service providers (like Supabase) necessary to keep the app running securely.</p>
+
+        <h2>4. User Rights</h2>
+        <p>You have full control over your data. You may request account deletion or data exports at any time by reaching out to our support team.</p>
+
+        <a href="mailto:runn.seegaa@gmail.com" class="contact-card">
+            Contact Support: runn.seegaa@gmail.com
+        </a>
+
+        <div class="footer">
+            Last updated: February 2026<br>
+            &copy; 2026 RunnSeegaa. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
